@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Course Portal</title>
+    <link rel="stylesheet" href="7_sp1.css">
+</head>
+<body>
+
+    <header>
+        <h1>Online Course Portal</h1>
+        <p>Learn Anytime, Anywhere</p>
+    </header>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/login">Login</a>
+    </nav>
+
+    <div class="container">
+
+        <h2>Welcome Students!</h2>
+
+        <p>Login to access your online course materials.</p>
+
+        <h3>Student Login</h3>
+
+        <form action="/login" method="POST">
+
+            <label>Username:</label>
+            <input type="text" name="username"
+                   placeholder="Enter username" required>
+
+            <label>Password:</label>
+            <input type="password" name="password"
+                   placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
