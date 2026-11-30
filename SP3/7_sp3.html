@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Reservation Portal</title>
+    <link rel="stylesheet" href="7_sp3.css">
+</head>
+<body>
+
+    <header>
+        <h1>Hotel Reservation Portal</h1>
+        <p>Book Your Stay With Us</p>
+    </header>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/login">Login</a>
+    </nav>
+
+    <div class="container">
+
+        <h2>Welcome to Our Hotel</h2>
+
+        <p>Login to book your hotel room online.</p>
+
+        <h3>User Login</h3>
+
+        <form action="/login" method="POST">
+
+            <label>Username:</label>
+            <input type="text" name="username"
+                   placeholder="Enter username" required>
+
+            <label>Password:</label>
+            <input type="password" name="password"
+                   placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
