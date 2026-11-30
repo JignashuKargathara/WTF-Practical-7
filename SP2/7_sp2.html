@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Attendance Portal</title>
+    <link rel="stylesheet" href="7_sp2.css">
+</head>
+<body>
+
+    <header>
+        <h1>Employee Attendance Portal</h1>
+        <p>Employee Management System</p>
+    </header>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/login">Login</a>
+    </nav>
+
+    <div class="container">
+
+        <h2>Employee Login</h2>
+
+        <form action="/login" method="POST">
+
+            <label>Username:</label>
+            <input type="text" name="username"
+                   placeholder="Enter username" required>
+
+            <label>Password:</label>
+            <input type="password" name="password"
+                   placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
