@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Central City Library</title>
+    <link rel="stylesheet" href="style7.css">
+</head>
+<body>
+
+    <header>
+        <h1>Central City Library</h1>
+        <p>Online Library Management Portal</p>
+    </header>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/login">Login</a>
+    </nav>
+
+    <div class="container">
+        <h2>Welcome to Central City Library</h2>
+
+        <p>
+            Access library resources and manage
+            your membership through our online portal.
+        </p>
+
+        <h3>Member Login</h3>
+
+        <form action="/login" method="POST">
+
+            <label>Username:</label>
+            <input type="text" name="username"
+                   placeholder="Enter username" required>
+
+            <label>Password:</label>
+            <input type="password" name="password"
+                   placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
